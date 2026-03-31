@@ -1,0 +1,92 @@
+.quiz_container{
+    width: 600px;
+    margin: 20px auto;
+    background-color: aliceblue;
+    border-radius: 4px;
+}
+.quiz{
+    padding: 20px;
+    background-color: rgb(240, 243, 255);
+    display: flex;
+    justify-content: space-between;
+    border-radius: 6px;
+}
+.quiz-area h2{
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.answer_area{
+    margin-bottom: 20px;
+    background-color: white;
+}
+.answer_area .answer{
+    margin-top: 10px;
+    padding: 20px;
+    font-weight: bold;
+    font-size: 18px;
+}
+.Submit{
+    display: block;
+    margin: 0 auto;
+    width: 40%;
+    padding: 20px;
+    background-color: rgba(29, 29, 191, 0.759);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+}
+.answer_area .answer label{
+    cursor: pointer;
+}
+.answer_area .answer input[type="Radio"]:checked + label {
+  color: rgba(29, 29, 191, 0.759);
+}
+.bullets{
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #dfdfdf;
+    background-color: rgb(240, 243, 255);
+    padding: 20px;
+    width: 40%;
+    border-radius: 6px;
+    margin: 20px auto;
+}
+
+.bullets .spans{
+    flex: 1;
+    display: flex;
+}
+.bullets .spans span{
+    width: 20px;
+    height: 20px;
+    background-color: #91979e6b;
+    border-radius: 50%;
+    margin-right: 5px;
+    cursor: pointer;
+}
+.bullets .spans span.on {
+  background-color: #0075ff;
+}
+.bullets .spans span:hover{
+    background-color: #0075ff;
+}
+.bullets .countdown{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.results{
+    display: block;
+    text-align: center;
+    padding: 20px;
+    background-color: #0075ff;
+    font-weight: bold;
+    color: #fff;
+    font-size: 18px;
+    width: 50%;
+    margin: 10px auto;
+}
